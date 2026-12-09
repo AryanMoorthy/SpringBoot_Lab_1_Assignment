@@ -1,7 +1,10 @@
 # DevConnect API (Lab 01)
 
-## Group & Repository
-- **Group:** Group B
+## Student & Repository Details
+- **Name:** Aryan Moorthy
+- **Roll Number:** 10065
+- **Group:** B
+- **Batch:** 2029
 - **Project:** DevConnect (Developer & Project modules)
 
 ## Setup & Database Instructions
